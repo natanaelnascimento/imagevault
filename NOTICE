@@ -1,0 +1,10 @@
+BDImagens
+Copyright 2014 Natanael Santos do Nascimento
+
+O JAR inclui o driver pgJDBC, do PostgreSQL Global Development Group, sob
+BSD-2-Clause, e as anotações Checker Qual, dos desenvolvedores do Checker
+Framework, sob a licença MIT.
+
+Os textos e avisos distribuídos pelos projetos ficam em META-INF/LICENSE
+(pgJDBC), META-INF/LICENSE.txt (Checker Qual) e META-INF/licenses/ (componentes
+SCRAM e StringPrep incluídos no pgJDBC).
