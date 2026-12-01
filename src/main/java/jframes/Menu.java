@@ -18,7 +18,7 @@ public class Menu extends javax.swing.JFrame {
     public Menu(SessaoBanco sessao) {
         this.sessao = sessao;
         initComponents();
-        setTitle("BDImagens");
+        setTitle("ImageVault");
         sessao.adicionarRodape(this, () -> {});
     }
 

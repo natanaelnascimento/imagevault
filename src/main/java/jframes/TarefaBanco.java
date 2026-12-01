@@ -18,7 +18,7 @@ final class TarefaBanco {
     }
 
     static <T> T executar(Window janela, String mensagem, Callable<T> tarefa) throws Exception {
-        JDialog progresso = new JDialog(janela, "BDImagens", Dialog.ModalityType.APPLICATION_MODAL);
+        JDialog progresso = new JDialog(janela, "ImageVault", Dialog.ModalityType.APPLICATION_MODAL);
         progresso.setDefaultCloseOperation(WindowConstants.DO_NOTHING_ON_CLOSE);
         JPanel painel = new JPanel(new BorderLayout(0, 10));
         painel.setBorder(new EmptyBorder(16, 20, 16, 20));

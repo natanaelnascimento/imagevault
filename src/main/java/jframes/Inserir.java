@@ -22,7 +22,7 @@ public class Inserir extends javax.swing.JFrame {
     public Inserir(SessaoBanco sessao) {
         this.sessao = sessao;
         initComponents();
-        setTitle("BDImagens · Inserir imagem");
+        setTitle("ImageVault · Inserir imagem");
         jScrollPane1.setPreferredSize(new java.awt.Dimension(500, 180));
         carregarCampos();
         sessao.adicionarRodape(this, this::carregarCampos);

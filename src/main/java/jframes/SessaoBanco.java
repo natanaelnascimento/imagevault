@@ -9,7 +9,7 @@ import javax.swing.JPanel;
 import javax.swing.border.EmptyBorder;
 
 public final class SessaoBanco {
-    private static final String ROTULO = "bdimagens.destino";
+    private static final String ROTULO = "imagevault.destination";
     private ConfigurarBanco.Selecionado selecionado;
 
     ImagemDAO atual() {

@@ -18,7 +18,7 @@ public class Consultar extends javax.swing.JFrame {
     public Consultar(SessaoBanco sessao) {
         this.sessao = sessao;
         initComponents();
-        setTitle("BDImagens · Consultar imagem");
+        setTitle("ImageVault · Consultar imagem");
         sessao.adicionarRodape(this, this::limpar);
     }
 

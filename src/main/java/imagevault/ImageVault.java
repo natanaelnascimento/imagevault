@@ -1,4 +1,4 @@
-package bdimagens;
+package imagevault;
 
 import java.awt.EventQueue;
 import javax.swing.UIManager;
@@ -9,7 +9,7 @@ import jframes.SessaoBanco;
 /**
  * @author nnascimen7o
  */
-public final class BDImagens {
+public final class ImageVault {
     public static void main(String[] args) {
         EventQueue.invokeLater(() -> {
             try {

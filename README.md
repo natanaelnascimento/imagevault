@@ -1,4 +1,4 @@
-# BDImagens
+# ImageVault
 
 Aplicativo desktop em Java Swing para inserir, consultar e atualizar imagens no PostgreSQL. O formulário é montado com as colunas da tabela escolhida. A cópia original, de Natanael Santos do Nascimento, tem um JAR de agosto de 2014.
 
@@ -8,7 +8,7 @@ Use JDK 17, Maven 3.9 e um ambiente gráfico.
 
 ```sh
 mvn clean package
-java -jar target/bdimagens.jar
+java -jar target/imagevault.jar
 ```
 
 ## Inserir em uma tabela existente

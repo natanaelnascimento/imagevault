@@ -4,10 +4,10 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <groupId>dev.natanaelnascimento</groupId>
-    <artifactId>bdimagens</artifactId>
+    <artifactId>imagevault</artifactId>
     <version>1.0.0</version>
-    <name>BDImagens</name>
-    <description>Aplicativo Java Swing para guardar, consultar e atualizar imagens no PostgreSQL.</description>
+    <name>ImageVault</name>
+    <description>Aplicativo desktop em Java Swing para incluir, consultar e atualizar imagens armazenadas no PostgreSQL.</description>
     <licenses>
         <license>
             <name>Apache License, Version 2.0</name>
@@ -57,7 +57,7 @@
                             <transformers>
                                 <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
                                 <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-                                    <mainClass>bdimagens.BDImagens</mainClass>
+                                    <mainClass>imagevault.ImageVault</mainClass>
                                 </transformer>
                             </transformers>
                         </configuration>

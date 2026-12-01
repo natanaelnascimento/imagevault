@@ -23,7 +23,7 @@ public class Atualizar extends javax.swing.JFrame {
     public Atualizar(SessaoBanco sessao) {
         this.sessao = sessao;
         initComponents();
-        setTitle("BDImagens · Atualizar imagem");
+        setTitle("ImageVault · Atualizar imagem");
         jScrollPane1.setPreferredSize(new java.awt.Dimension(500, 180));
         sessao.adicionarRodape(this, this::limpar);
         limpar();
